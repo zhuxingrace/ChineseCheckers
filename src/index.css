@@ -1,0 +1,33 @@
+:root {
+  color: #f4efe4;
+  background:
+    radial-gradient(circle at top, rgba(241, 196, 111, 0.14), transparent 42%),
+    linear-gradient(180deg, #1a2330 0%, #121924 52%, #0c1118 100%);
+  font-family: 'Trebuchet MS', 'Verdana', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  text-rendering: optimizeLegibility;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
